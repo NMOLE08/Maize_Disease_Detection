@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Data files
+*.pth
+*.pkl
+*.h5
+*.hdf5
+*.npy
+*.npz
+
+# Logs and outputs
+logs/
+*.log
+
+# Model checkpoints
+checkpoints/
+
+# Dataset (don't upload large files)
+data/
+splitted_data/
+
+# Training outputs
+training_history.png
+confusion_matrix.png
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# Environment variables
+.env
+
+# System Files
+.DS_Store
+Thumbs.db
